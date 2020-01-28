@@ -9,6 +9,7 @@ berikut langkah-langkahnya
 `chmod 777 *.py`
 `python2 websploit.py`
 
+
 2. kemudian buka modul yang tersedia dengan
 `show modules`
 
